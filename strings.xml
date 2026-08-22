@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IOS LAUNCHER</string>
+
+    <string name="permissions_title">Permissões necessárias</string>
+    <string name="permissions_subtitle">Conceda os acessos abaixo para o IOS LAUNCHER funcionar perfeitamente</string>
+    <string name="permissions_continue">Continuar</string>
+    <string name="permissions_grant">Permitir</string>
+    <string name="permissions_granted">Concedida</string>
+
+    <string name="perm_camera_title">Câmera</string>
+    <string name="perm_camera_desc">Abrir a câmera com a tela bloqueada</string>
+
+    <string name="perm_phone_title">Estado do telefone</string>
+    <string name="perm_phone_desc">Mostrar chamadas com a tela bloqueada</string>
+
+    <string name="perm_notification_title">Acesso a notificações</string>
+    <string name="perm_notification_desc">Mostrar notificações com a tela bloqueada</string>
+
+    <string name="perm_storage_title">Armazenamento</string>
+    <string name="perm_storage_desc">Definir papel de parede e salvar imagens</string>
+
+    <string name="perm_overlay_title">Exibir sobre outros apps</string>
+    <string name="perm_overlay_desc">Mostrar Control Center e Assistive Touch em qualquer tela</string>
+
+    <string name="perm_accessibility_title">Acessibilidade</string>
+    <string name="perm_accessibility_desc">Exibir Dynamic Island e informações rápidas</string>
+
+    <string name="perm_default_launcher_title">Launcher padrão</string>
+    <string name="perm_default_launcher_desc">Definir o IOS LAUNCHER como tela inicial do seu Android</string>
+
+    <string name="app_library_title">Biblioteca de Apps</string>
+    <string name="search_apps_hint">Buscar</string>
+</resources>
